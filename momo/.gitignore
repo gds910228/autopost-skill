@@ -1,0 +1,20 @@
+# Dependencies
+node_modules/
+
+# Chrome browser data (sensitive - contains cookies, login state)
+chrome_profile/
+pw_chrome_data/
+pw_maimai_session/
+
+# Cookies (sensitive)
+dp_cookies.json
+maimai_cookies.json
+
+# Runtime state
+post_state.txt
+
+# Temp files
+*.html
+*.png
+*.jpg
+*.jpeg

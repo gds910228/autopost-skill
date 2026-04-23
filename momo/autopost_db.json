@@ -1,0 +1,41 @@
+{
+  "articles": [
+    {
+      "id": 1,
+      "title": "AI床垫进入中国",
+      "content": "[已发布-内容已省略]",
+      "platform": "maimai",
+      "identity": "每日新知识汇",
+      "topic": "AI创作者AMA知无不言",
+      "status": "posted",
+      "created_at": "2026-04-22 22:53",
+      "posted_at": "2026-04-22 23:12",
+      "posted_url": ""
+    },
+    {
+      "id": 4,
+      "title": "智谱Coding Plan老套餐变更",
+      "content": "[已发布-内容已省略]",
+      "platform": "maimai",
+      "identity": "每日新知识汇",
+      "topic": "AI创作者AMA知无不言",
+      "status": "posted",
+      "created_at": "2026-04-23 12:48",
+      "posted_at": "2026-04-23 12:57",
+      "posted_url": ""
+    },
+    {
+      "id": 7,
+      "title": "Token消耗量成KPI",
+      "content": "[已发布-内容已省略]",
+      "platform": "maimai",
+      "identity": "每日新知识汇",
+      "topic": "AI创作者AMA知无不言",
+      "status": "posted",
+      "created_at": "2026-04-23 12:48",
+      "posted_at": "2026-04-23 12:59",
+      "posted_url": ""
+    }
+  ],
+  "next_id": 8
+}
